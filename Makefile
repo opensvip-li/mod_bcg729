@@ -24,7 +24,7 @@ clone_bcg729:
 	if [ ! -d bcg729 ]; then \
 		git clone https://github.com/BelledonneCommunications/bcg729.git; \
 	fi
-	pushd bcg729; git fetch; git checkout 1.1.1; popd;
+	pushd bcg729; git fetch; git checkout 1.1.2; popd;
 
 bcg729: clone_bcg729
 	cd bcg729 && $(CMAKE) . -DENABLE_SHARED=NO -DENABLE_STATIC=YES -DCMAKE_POSITION_INDEPENDENT_CODE=YES && make && cd ..
